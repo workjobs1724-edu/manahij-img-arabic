@@ -6511,11 +6511,15 @@
    "title": "النص الأدبي: لذة الإبداع",
    "book": "g7t2",
    "pages": [
-    225,
-    223
+    223,
+    225
    ],
    "page_source": "lesson_src",
-   "images": []
+   "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-arabic/pages/g7/t2/p223.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-arabic/pages/g7/t2/p224.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-arabic/pages/g7/t2/p225.webp"
+   ]
   },
   {
    "lesson_id": "g7ar_06_12",
